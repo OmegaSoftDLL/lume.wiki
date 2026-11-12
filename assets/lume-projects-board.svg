@@ -58,7 +58,7 @@
   <g class="scan-line">
     <rect x="1008" y="30" width="230" height="32" rx="16" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
     <circle cx="1025" cy="46" r="5" fill="#10b981" class="pulse-dot"/>
-    <text x="1037" y="50" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">14/14 DONE · QUALIFY PASS ✓</text>
+    <text x="1037" y="50" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">56/56 DONE · QUALIFY PASS ✓</text>
   </g>
 
   <!-- COLUMN 1: Core Toolchain, Prover &amp; Memory -->
@@ -178,12 +178,12 @@
     <rect x="0" y="0" width="298" height="48" rx="14" fill="url(#col4Grad)" fill-opacity="0.22"/>
     <circle cx="22" cy="24" r="6" fill="#f59e0b" class="pulse-dot"/>
     <text x="36" y="21" class="col-hdr">4. COMMUNITY &amp; ECOSYSTEM HUB</text>
-    <text x="36" y="37" class="col-sub">11-Page Wiki · CLI Parity · IDE · Apps</text>
+    <text x="36" y="37" class="col-sub">12-Page Wiki · CLI Parity · IDE · Apps</text>
 
     <!-- Card 4.1 -->
     <rect x="12" y="60" width="274" height="82" rx="10" fill="#0d1830" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.2"/>
     <text x="24" y="80" class="card-title">Bilingual Community Hub (EN / PT-BR)</text>
-    <text x="24" y="98" class="card-body">GitHub Discussions, RFC governance, 11-page</text>
+    <text x="24" y="98" class="card-body">GitHub Discussions, RFC governance, 12-page</text>
     <text x="24" y="114" class="card-body">Official Wiki &amp; 10-chapter lume manual</text>
     <text x="24" y="132" class="card-tag" fill="#fbbf24">[LIVE COMMUNITY 🦎] #community-rfc</text>
 
